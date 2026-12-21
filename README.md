@@ -16,6 +16,7 @@ Each problem includes:
 | 0001 | Two Sum | [0001](0001-Two-Sum/README.md) |
 | 0121 | Best Time to Buy and Sell Stock | [0121](0121-Best-Time-to-Buy-and-Sell-Stock/README.md) |
 | 0125 | Valid Palindrome | [0125](0125-Valid-Palindrome/README.md) |
+| 0167 | Two Sum II - Input Array Is Sorted | [0167](0167-Two-Sum-II-Input-Array-Is-Sorted/README.md) |
 | 0217 | Contains Duplicate | [0217](0217-Contains-Duplicate/README.md) |
 | 0242 | Valid Anagram | [0242](0242-Valid-Anagram/README.md) |
 | 1480 | Running Sum of 1d Array | [1480](1480-Running-Sum-of-1d-Array/README.md) |
