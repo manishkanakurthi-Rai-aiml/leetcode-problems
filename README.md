@@ -14,6 +14,7 @@ Each problem includes:
 | Problem | Title | Solution |
 |---|---|---|
 | 0001 | Two Sum | [0001](0001-Two-Sum/README.md) |
+| 0026 | Remove Duplicates from Sorted Array | [0026](0026-Remove-Duplicates-from-Sorted-Array/README.md) |
 | 0121 | Best Time to Buy and Sell Stock | [0121](0121-Best-Time-to-Buy-and-Sell-Stock/README.md) |
 | 0125 | Valid Palindrome | [0125](0125-Valid-Palindrome/README.md) |
 | 0167 | Two Sum II - Input Array Is Sorted | [0167](0167-Two-Sum-II-Input-Array-Is-Sorted/README.md) |
