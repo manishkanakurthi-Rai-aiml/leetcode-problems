@@ -29,7 +29,33 @@ Instead of recomputing the sum of every `k`-length subarray from scratch, mainta
 - **Time Complexity: O(n)** – Single pass through the array after the initial `k`-element sum.
 - **Space Complexity: O(1)** – Only a few scalar variables are used.
 
-## C++ Solution
+## C++ Solution (First Version)
+
+```cpp
+class Solution {
+public:
+    double findMaxAverage(vector<int>& nums, int k) {
+        int n=nums.size();
+
+        double a=accumulate(nums.begin(), nums.begin()+k, 0),sum=0.0;
+        for(int i = 0; i<k; i++)
+        {
+            sum += nums[i];
+        }
+
+        for(int i = k; i < n;i++)
+        {
+            sum += nums[i]-nums[i-k];
+            a = max(a,sum);
+        }
+
+        return a/k;
+        
+    }
+};
+```
+
+## C++ Solution (Cleaner Version)
 
 ```cpp
 class Solution {
@@ -50,5 +76,12 @@ public:
     }
 };
 ```
+
+## Runtime Comparison (Why the First Version Can Show Less Runtime)
+
+Both versions have the exact same **$O(n)$ time complexity** and **$O(1)$ space complexity** (in fact, the first version does slightly more work because it sums the first `k` elements twice). When the first version reports a lower runtime on LeetCode, it is due to:
+
+1. **LeetCode Judge Variance:** Runtime on LeetCode fluctuates by a few milliseconds between runs based on server CPU load, cache state, and test-runner scheduling.
+2. **Integer vs. Floating-Point `accumulate`:** `accumulate(..., 0)` uses integer addition, whereas `accumulate(..., 0.0)` uses `double` addition and `int`-to-`double` conversions. Note that the second version is still safer and cleaner because it avoids the extra loop and prevents potential `int` overflow in `accumulate(..., 0)`.
 
 **Separate File:** [solution.cpp](solution.cpp)
