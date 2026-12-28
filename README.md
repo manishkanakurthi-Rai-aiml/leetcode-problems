@@ -20,6 +20,7 @@ Each problem includes:
 | 0167 | Two Sum II - Input Array Is Sorted | [0167](0167-Two-Sum-II-Input-Array-Is-Sorted/README.md) |
 | 0217 | Contains Duplicate | [0217](0217-Contains-Duplicate/README.md) |
 | 0242 | Valid Anagram | [0242](0242-Valid-Anagram/README.md) |
+| 0643 | Maximum Average Subarray I | [0643](0643-Maximum-Average-Subarray-I/README.md) |
 | 1480 | Running Sum of 1d Array | [1480](1480-Running-Sum-of-1d-Array/README.md) |
 | 2769 | Find the Maximum Achievable Number | [2769](2769-Maximum-Achievable-Number/README.md) |
 
